@@ -1,0 +1,5 @@
+Generally, if you bought a physical copy of Windows, the product key should be on a label or card inside the box that Windows came in. If Windows came preinstalled on your PC, the product key should appear on a sticker on your device. If you've lost or can't find the product key, contact the manufacturer.
+
+The Activation Key is a string of numbers and letters which is used to activate a carrier or algorithm library. A “carrier” is a file in which you can hide data using specific methods. Carriers are usually multimedia files (images, sounds, or even web pages).
+
+You'll need an Online Banking activation code when you register or re-register for Online Banking. It's used to generate or reset your security number and password for your online access. We'll send your activation code by text message if you have a valid mobile number, or by post if you don't have one on file
